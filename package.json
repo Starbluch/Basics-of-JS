@@ -1,0 +1,23 @@
+{
+  "name": "js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Starbluch/-Basics-of-Js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Starbluch/-Basics-of-Js/issues"
+  },
+  "homepage": "https://github.com/Starbluch/-Basics-of-Js#readme",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
